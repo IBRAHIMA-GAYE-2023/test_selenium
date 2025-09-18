@@ -29,11 +29,11 @@ class TestingProject(unittest.TestCase):
 
 
         # Connexion
-        Email = self.driver.find_element(By.ID,'email')
-        Email.send_keys('kaw@gmail.com')
+        email = self.driver.find_element(By.ID,'email')
+        email.send_keys('kaw@gmail.com')
 
-        Password= self.driver.find_element(By.ID,'password')
-        Password.send_keys('098098')
+        password= self.driver.find_element(By.ID,'password')
+        password.send_keys('098098')
 
         submit_button = self.driver.find_element(By.ID,'envoie')
         time.sleep(5)
@@ -45,11 +45,11 @@ class TestingProject(unittest.TestCase):
         time.sleep(5)
         create_link.click()
 
-        Titre = self.driver.find_element(By.ID,'titre')
-        Titre.send_keys('La lampe')
+        titre = self.driver.find_element(By.ID,'titre')
+        titre.send_keys('La lampe')
 
-        Contenu= self.driver.find_element(By.ID,'content')
-        Contenu.send_keys('Bienvenue sur lorem ipsum')
+        contenu= self.driver.find_element(By.ID,'content')
+        contenu.send_keys('Bienvenue sur lorem ipsum')
 
         submit_button = self.driver.find_element(By.NAME,'btn-crea')
         time.sleep(5)
@@ -61,11 +61,11 @@ class TestingProject(unittest.TestCase):
         time.sleep(5)
         submit_button.click()
 
-        Titre = self.driver.find_element(By.ID,'titre')
-        Titre.send_keys('La lampe')
+        titre = self.driver.find_element(By.ID,'titre')
+        titre.send_keys('La lampe')
 
-        Contenu= self.driver.find_element(By.ID,'content')
-        Contenu.send_keys('Bienvenue sur lorem ipsum')
+        contenu= self.driver.find_element(By.ID,'content')
+        contenu.send_keys('Bienvenue sur lorem ipsum')
 
         submit_button = self.driver.find_element(By.NAME,'edit-2')
         time.sleep(5)
@@ -122,11 +122,11 @@ class TestingProject(unittest.TestCase):
 
 
         #Retouner pour connecter à nouveaux
-        Email = self.driver.find_element(By.ID,'email')
-        Email.send_keys('kaw@gmail.com')
+        email = self.driver.find_element(By.ID,'email')
+        email.send_keys('kaw@gmail.com')
 
-        Password= self.driver.find_element(By.ID,'password')
-        Password.send_keys('098098')
+        password= self.driver.find_element(By.ID,'password')
+        password.send_keys('098098')
 
         submit_button = self.driver.find_element(By.ID,'envoie')
         time.sleep(5)
